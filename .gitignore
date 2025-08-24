@@ -1,0 +1,14 @@
+# Environments
+.venv/
+__pycache__/
+*.pyc
+
+# Local config
+.env
+
+# Flask instance folder (SQLite db)
+instance/
+
+# OS
+.DS_Store
+Thumbs.db

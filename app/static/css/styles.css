@@ -1,0 +1,7 @@
+body { background-color: #f6f7fb; }
+#map { height: 380px; width: 100%; }
+.card { border: none; }
+.card .card-title { font-weight: 700; }
+.place-card { transition: transform 0.1s ease-in-out; }
+.place-card:hover { transform: translateY(-2px); }
+.badge { font-weight: 500; }
